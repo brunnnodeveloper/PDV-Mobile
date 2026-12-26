@@ -8,9 +8,9 @@ Caixa e gestão de vendas em português para comércio, alimentação e serviço
 
 ## Experimente
 
-- [Baixe o APK de demonstração](https://github.com/brunnnodeveloper/PDV-Mobile/releases/download/v1.0-demo/PDV-Mobile.apk) para Android 8 ou posterior com Android System WebView atualizado. Confira o SHA-256 da versão, abra o arquivo e, se necessário, permita a instalação pelo aplicativo usado para baixar. Revogue essa permissão depois.
-- [Baixe o painel web](https://github.com/brunnnodeveloper/PDV-Mobile/releases/download/v1.0-demo/Painel.html) e abra o arquivo no Chrome atualizado com armazenamento local habilitado. Para demonstrar duas abas, use o servidor local abaixo.
-- O AAB da versão é para avaliação técnica. Não é instalável diretamente. Os dois pacotes Android usam assinatura de demonstração. Não houve envio à Google Play.
+- [Baixe o APK de demonstração](https://github.com/brunnnodeveloper/PDV-Mobile/raw/refs/heads/main/downloads/PDV-Mobile.apk) para Android 8 ou posterior com Android System WebView atualizado. Confira o [SHA-256](downloads/SHA256SUMS.txt) da versão, abra o arquivo e, se necessário, permita a instalação pelo aplicativo usado para baixar. Revogue essa permissão depois.
+- [Baixe o painel web](https://github.com/brunnnodeveloper/PDV-Mobile/raw/refs/heads/main/downloads/Painel.html) e abra o arquivo no Chrome atualizado com armazenamento local habilitado. Para demonstrar duas abas, use o servidor local abaixo.
+- O [AAB da versão](downloads/PDV-Mobile.aab) é para avaliação técnica. Não é instalável diretamente. Os dois pacotes Android usam assinatura de demonstração. Não houve envio à Google Play.
 
 ## Roteiro de apresentação
 
