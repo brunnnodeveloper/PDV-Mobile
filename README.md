@@ -1,25 +1,46 @@
 # PDV Mobile
 
-Caixa e gestão de vendas em português para comércio, alimentação e serviços. Experimente uma venda no celular, confira o estoque e acompanhe o faturamento do dia pelo navegador.
+<p align="center">
+  <a href="https://brunnnodeveloper.github.io/PDV-Mobile/demo/"><img src="docs/media/preview.png" width="320" alt="PDV Mobile no celular com faturamento, ticket médio e vendas recentes"></a>
+</p>
 
-<p align="center"><img src="celular.png" width="315" alt="Painel do celular com faturamento e últimas vendas"></p>
+Transforme o celular em um caixa para comércio, alimentação e serviços. Cadastre produtos, aplique descontos e acompanhe as vendas do dia no painel.
 
-**Protótipo comercial offline.** Todas as vendas são simulações. Use apenas dados fictícios. O aplicativo não movimenta dinheiro, lê cartões, emite documentos fiscais ou se comunica com operadoras.
+[**Baixar APK**](https://raw.githubusercontent.com/brunnnodeveloper/PDV-Mobile/main/downloads/PDV-Mobile.apk) · [**Abrir demonstração**](https://brunnnodeveloper.github.io/PDV-Mobile/demo/) · [**Assistir em 2× com legendas**](https://brunnnodeveloper.github.io/PDV-Mobile/#video)
+
+**Quer uma versão para sua empresa?** [Solicite uma proposta em brunnojob.tech](https://brunnojob.tech/) para personalizar a marca, integrar meios de pagamento e planejar a distribuição.
+
+## Roteiro de apresentação
+
+Acompanhe uma venda de R$ 14,50 nas três animações em 3D. Clique em cada GIF para testar o PDV. A demonstração usa dados fictícios, sem cobranças reais ou emissão fiscal.
+
+### 1. Celular Android e Google Play
+
+Abra **Vender**, escolha **Café especial** e toque em **Cobrar**. Selecione Pix. Para testar o envio ao terminal, feche a janela de cobrança e vincule a maquininha no próximo passo.
+
+[![Celular em 3D com o catálogo, o carrinho e a escolha de Pix](docs/media/celular.gif)](https://brunnnodeveloper.github.io/PDV-Mobile/demo/)
+
+O APK permite testar o aplicativo agora. Para distribuir a versão comercial na Google Play, o cliente precisará de uma conta de desenvolvedor verificada no Play Console, assinatura de produção e aprovação do aplicativo. O protótipo ainda não foi publicado na loja.
+
+### 2. Maquininha
+
+Em **Maquininha**, escolha uma marca e digite a chave fictícia `DEMO-2026`. Volte a **Vender → Cobrar → Enviar para maquininha**. Confira o valor e toque em **Simular aprovação** para gerar o comprovante. Se recusar, o estoque permanece igual.
+
+[![Terminal em 3D com vínculo de teste, aprovação e comprovante](docs/media/terminal.gif)](https://brunnnodeveloper.github.io/PDV-Mobile/demo/#terminal)
+
+### 3. Painel web
+
+Abra **Painel** no mesmo navegador. No exemplo, o faturamento passa de R$ 439,30 para R$ 453,80. A venda nº 7 aparece em **Vendas** e o saldo do café cai de 18 para 17 unidades em **Catálogo**.
+
+[![Monitor em 3D com faturamento atualizado, histórico e saldo dos produtos](docs/media/web.gif)](https://brunnnodeveloper.github.io/PDV-Mobile/demo/)
+
+Para reproduzir a sequência, use duas abas do mesmo perfil do navegador, uma para o [caixa](https://brunnnodeveloper.github.io/PDV-Mobile/demo/) e outra para o [terminal](https://brunnnodeveloper.github.io/PDV-Mobile/demo/#terminal). O APK e o navegador têm bases locais independentes. Os aparelhos em 3D ilustram os modos de uso. A conexão entre dispositivos físicos depende da integração do cliente.
 
 ## Experimente
 
 - [Baixe o APK de demonstração](https://github.com/brunnnodeveloper/PDV-Mobile/raw/refs/heads/main/downloads/PDV-Mobile.apk) para Android 8 ou posterior com Android System WebView atualizado. Confira o [SHA-256](downloads/SHA256SUMS.txt) da versão, abra o arquivo e, se necessário, permita a instalação pelo aplicativo usado para baixar. Revogue essa permissão depois.
 - [Baixe o painel web](https://github.com/brunnnodeveloper/PDV-Mobile/raw/refs/heads/main/downloads/Painel.html) e abra o arquivo no Chrome atualizado com armazenamento local habilitado. Para demonstrar duas abas, use o servidor local abaixo.
 - O [AAB da versão](downloads/PDV-Mobile.aab) é para avaliação técnica. Não é instalável diretamente. Os dois pacotes Android usam assinatura de demonstração. Não houve envio à Google Play.
-
-## Roteiro de apresentação
-
-1. Em **Ajustes**, personalize o nome da loja. Em **Catálogo**, cadastre um produto com preço e quantidade ou um serviço sem controle de estoque.
-2. Em **Vender**, toque nos itens, ajuste as quantidades e aplique um desconto. Toque em **Cobrar**, escolha Pix, crédito, débito ou dinheiro e simule o recebimento. Confira o comprovante em **Vendas**.
-3. Em **Maquininha**, selecione uma marca ilustrativa e use a chave fictícia `DEMO-2026`. Na próxima venda, escolha Pix ou cartão e **Enviar para maquininha**. Aprove ou recuse no mesmo aparelho ou na segunda aba.
-4. Confira o painel. Apenas vendas aprovadas entram no faturamento. Produtos com até cinco unidades aparecem no alerta. **Restaurar exemplos** apaga os dados locais e recria a loja fictícia.
-
-![Painel web com vendas, formas de pagamento e estoque](painel.png)
 
 ## Executar localmente
 
