@@ -1,0 +1,7 @@
+out/
+node_modules/
+*.p12
+*.jks
+.env
+*.apk
+*.aab

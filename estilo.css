@@ -1,0 +1,286 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f4f7f7;
+  color: #153239;
+  font:
+    15px/1.5 system-ui,
+    sans-serif;
+}
+header,
+.hero {
+  background: #102b32;
+  color: white;
+}
+header > div,
+nav,
+main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 20px 4%;
+}
+header > div,
+strong,
+.row,
+nav {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+strong {
+  font-size: 21px;
+  letter-spacing: -0.7px;
+}
+small,
+label {
+  font-weight: 650;
+  font-size: 12px;
+}
+header small,
+.tag {
+  background: #21434a;
+  color: #86f3c5;
+  padding: 5px 9px;
+  border-radius: 8px;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+#empresa,
+.end {
+  margin-left: auto;
+}
+nav {
+  overflow: auto;
+  padding-block: 0;
+  gap: 18px;
+  scrollbar-width: none;
+}
+button,
+input,
+select {
+  font: inherit;
+  border-radius: 11px;
+  border: 0;
+  padding: 12px 15px;
+  max-width: 100%;
+  min-width: 0;
+}
+button {
+  cursor: pointer;
+  background: #e8f0ef;
+  color: #144b46;
+  font-weight: 650;
+  min-height: 44px;
+}
+button:hover {
+  filter: brightness(0.94);
+}
+nav button {
+  white-space: nowrap;
+  color: #c2d3d6;
+  background: none;
+  border-radius: 0;
+  padding: 10px 2px 15px;
+  border-bottom: 3px solid transparent;
+}
+nav .active {
+  border-color: #63edb3;
+  color: #74f3bc;
+}
+input,
+select {
+  width: 100%;
+  background: white;
+  border: 1px solid #ccdada;
+  margin: 5px 0 12px;
+  font-weight: 400;
+  font-size: 16px;
+}
+h1,
+h2,
+p {
+  margin: 0 0 12px;
+}
+h1 {
+  font-size: 27px;
+  letter-spacing: -1px;
+}
+h2 {
+  font-size: 18px;
+}
+p,
+.muted {
+  color: #587077;
+  font-size: 14px;
+}
+.row {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+.grid,
+.split,
+.cards {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 18px;
+}
+.split {
+  grid-template-columns: 1.35fr 1fr;
+}
+.cards {
+  grid-template-columns: repeat(auto-fit, minmax(146px, 1fr));
+  gap: 10px;
+}
+section,
+dialog,
+.item {
+  padding: 21px;
+  background: white;
+  border-radius: 17px;
+  border: 1px solid #dae5e5;
+  overflow-wrap: anywhere;
+  box-shadow: 0 4px 12px #1231;
+}
+.hero {
+  background: linear-gradient(125deg, #10343b, #08665a);
+  border: none;
+}
+.hero p {
+  color: #c7ede3;
+}
+.big {
+  font-size: clamp(21px, 2.3vw, 32px);
+  letter-spacing: -1px;
+  display: block;
+}
+.primary {
+  background: #65edb2;
+  color: #10382f;
+}
+.wide {
+  width: 100%;
+  margin-top: 10px;
+}
+.line {
+  border-top: 1px solid #e5eeee;
+  padding: 14px 0;
+  margin: 0;
+}
+.line div {
+  flex: 1;
+  min-width: 94px;
+}
+.item {
+  text-align: left;
+  display: grid;
+  gap: 8px;
+  padding: 16px;
+  color: #163b40;
+}
+.item b,
+.green {
+  color: #00795d;
+}
+.item i {
+  background: #dcf7ed;
+  font: 700 17px system-ui;
+  padding: 7px;
+  border-radius: 10px;
+  width: 36px;
+  text-align: center;
+}
+.bar {
+  background: #e8f1f0;
+  border-radius: 6px;
+  margin: 5px 0 16px;
+}
+.bar div {
+  height: 9px;
+  border-radius: 6px;
+  background: #12ae87;
+}
+dialog {
+  color: inherit;
+  width: min(440px, 94vw);
+  max-height: 90vh;
+}
+dialog::backdrop {
+  background: #071a23a8;
+}
+aside:not(:empty) {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #102b32;
+  color: white;
+  padding: 14px;
+  border-radius: 12px;
+  width: max-content;
+  max-width: 90%;
+}
+.terminal {
+  max-width: 440px;
+  margin: auto;
+  text-align: center;
+}
+.terminal button {
+  width: 100%;
+  margin-top: 12px;
+}
+main {
+  padding-block: 28px;
+}
+@media (max-width: 730px) {
+  .split,
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .hero {
+    grid-column: 1/-1;
+  }
+  section {
+    padding: 15px;
+  }
+  #empresa {
+    display: none;
+  }
+  header > div {
+    justify-content: space-between;
+  }
+  nav {
+    gap: 15px;
+  }
+  h1 {
+    font-size: 23px;
+  }
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+  .item {
+    padding: 12px;
+  }
+  .row {
+    gap: 7px;
+  }
+  main {
+    padding-block: 18px;
+  }
+  .big {
+    font-size: 20px;
+  }
+  .hero .big {
+    font-size: 31px;
+  }
+}
+nav button {
+  flex: none;
+}
