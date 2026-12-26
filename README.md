@@ -1,7 +1,7 @@
 # PDV Mobile
 
 <p align="center">
-  <a href="https://brunnnodeveloper.github.io/PDV-Mobile/demo/"><img src="docs/media/preview.png" width="320" alt="PDV Mobile no celular com faturamento, ticket médio e vendas recentes"></a>
+  <a href="https://brunnnodeveloper.github.io/PDV-Mobile/demo/"><img src="docs/media/celular-3d.png" width="320" alt="PDV Mobile no celular com faturamento, ticket médio e vendas recentes"></a>
 </p>
 
 Transforme o celular em um caixa para comércio, alimentação e serviços. Cadastre produtos, aplique descontos e acompanhe as vendas do dia no painel.
